@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+.hero {
+  background-image: linear-gradient(
+    45deg,
+    #FFF0DB, #f89500, #FFB74D,#FFA02A,#FF8800,#F17916,
+    #E66815,#BF5700,#e96d1b,#bd601a
+  );
+  background-blend-mode: overlay;
+  background-size: cover;
+  background-position: center;
+}
